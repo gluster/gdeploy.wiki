@@ -9,4 +9,4 @@ file to be defined by the user.
 ##Table of Contents
 
 1. [Gluster deploy architecture](https://github.com/nandajavarma/gluster-deploy/wiki/Gluster-Deploy)
-2. [Developer workflow]
+2. [Developer workflow](https://github.com/gluster/gdeploy/wiki/Developer-workflow)
