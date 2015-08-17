@@ -14,7 +14,7 @@ This section helps in setting up the development environment for anyone who wish
 
    ` python setup.py install`
 
-    OR
+   OR
 
     ` echo "export PYTHONPATH=$PYTHONPATH:'/path/to/gdeploy/glusterlib/'" >> ~/.bashrc`
 
@@ -26,7 +26,7 @@ This section helps in setting up the development environment for anyone who wish
 
    `pip install -r requirements.txt`
 
-    else install Ansible using your favorite tool. :-)
+   else install Ansible using your favorite tool. :-)
 
 ####Export the Ansible custom modules in the repo so that ansible can read it:
 
