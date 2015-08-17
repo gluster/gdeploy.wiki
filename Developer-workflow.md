@@ -6,9 +6,9 @@ This section helps in setting up the development environment for anyone who wish
 
 1. Clone the gdeploy repo
 
-` git clone git@github.com:nandajavarma/gdeploy.git`
+   ` git clone git@github.com:nandajavarma/gdeploy.git`
 
-` cd gdeploy`
+   ` cd gdeploy`
 
 2. Install the library module glusterlib:
 
