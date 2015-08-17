@@ -1,5 +1,3 @@
-##Developer workflow
-
 ###Development environment setup
 
 This section helps in setting up the development environment for anyone who wishes to contribute to the project.
