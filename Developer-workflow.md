@@ -16,7 +16,7 @@ This section helps in setting up the development environment for anyone who wish
 
    OR
 
-    ` echo "export PYTHONPATH=$PYTHONPATH:'/path/to/gdeploy/glusterlib/'" >> ~/.bashrc`
+   `echo "export PYTHONPATH=$PYTHONPATH:'/path/to/gdeploy/glusterlib/'" >> ~/.bashrc`
 
 ####Install dependent libraries:
 
@@ -46,7 +46,7 @@ This section helps in setting up the development environment for anyone who wish
 
    `echo "export GDEPLOY_TEMPLATES'/path/to/gdeploy/'" >> ~/.bashrc`
 
-    That's it! Try running gdeploy.
+   That's it! Try running gdeploy.
 
 
 >If you have made any changes, to apply the changes to the binary gdeploy run the command:
