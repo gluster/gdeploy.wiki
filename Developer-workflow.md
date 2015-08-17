@@ -4,7 +4,7 @@
 
 This section helps in setting up the development environment for anyone who wishes to contribute to the project.
 
-**1**. ####Clone the gdeploy repo
+1. ####Clone the gdeploy repo
 
    ` git clone git@github.com:nandajavarma/gdeploy.git`
 
