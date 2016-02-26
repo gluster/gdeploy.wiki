@@ -12,7 +12,7 @@ Go ahead and browse the contents we have to know more about usages and internals
 
 ##Table of Contents
 
-1. [Usage](https://github.com/nandajavarma/gluster-deploy/wiki/Usage)
-2. [Cooking the perfect configuration file](https://github.com/nandajavarma/gluster-deploy/wiki/Cooking-the-perfect-configuration-file)
+1. [Usage](https://github.com/gdeploy/gluster-deploy/wiki/Usage)
+2. [Cooking the perfect configuration file](https://github.com/gdeploy/gluster-deploy/wiki/Cooking-the-perfect-configuration-file)
 3. [Developer workflow](https://github.com/gluster/gdeploy/wiki/Developer-workflow)
-4. [Gluster deploy architecture](https://github.com/nandajavarma/gluster-deploy/wiki/Gluster-Deploy)
+4. [Gluster deploy architecture](https://github.com/gdeploy/gluster-deploy/wiki/Gluster-Deploy)
