@@ -1,6 +1,6 @@
 ## gdeploy <3 configuration files
 
-gdeploy uses the cool and awesome capabilities of Ansible to deploy on multiple servers whatever it is asked to. Initially, gdeploy used to be gluster deploy, which was basically a set of playbook files that lets you setup backend and create volumes. But the problem with playbooks is that, they are yamls, static, less user friendly(if the user is not familiar with ymls), and more over felt very hard coded to us. So we decided to build gdeploy, which takes in data from the user via a configuration file and fed it to Ansible playbooks and templates we have written (for out very own Ansible modules). So gdeploy's major job is to  parse, validate, and formatting the user given data and call appropriate Ansible playbooks. Sounds pretty straight forward, right? Okay, enough with the hizzztory. Now fun stuff:
+So you want to cook your first configuration file, huh? Awesome! It is pretty straight forward. gdeploy need a couple of sections for each of the operation it supports. So here it goes...
 
 ## hosts section
 
