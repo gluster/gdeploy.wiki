@@ -30,6 +30,8 @@ Each of these feature sections, unlike the core sections, are independent. Once 
 9. **shell** - Execute shell commands in remote machines.
 10. **update-file** - Copy file from local to remote or edits or updates remote file
 11. **yum** - Install or remove packages using yum package manager.
+12. **script** - Executes a custom shell script present in the local in remote machines.
+13. **openshift-ctl** - gdeploy section to handle openshift pod setup and configuration.
 
 Pretty neat, huh? It is about to get neater!
 There are some additional things that will help you write your configuration file.
