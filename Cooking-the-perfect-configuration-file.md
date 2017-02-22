@@ -11,9 +11,6 @@ That takes us to the way gdeploy discriminates operations it can do(or to put it
 ## Core sections:
 1. **backend-setup** - Sets up back-end for volume creation as per the performance requirements. 
 2. **backend-reset** - Resets the back-end setup (duh!)
-3. **peer** - Probes and detaches hosts to form and destroy Trusted Storage Pools respectively.
-4. **volume** - Creates and configures Gluster volumes
-5. **clients** - Mounts and un-mounts the Gluster volume. Supported filesystems types are: fuse, nfs, and cifs.
 
 ## Feature sections:
 
@@ -32,6 +29,10 @@ Each of these feature sections, unlike the core sections, are independent. Once 
 11. **yum** - Install or remove packages using yum package manager.
 12. **script** - Executes a custom shell script present in the local in remote machines.
 13. **openshift-ctl** - gdeploy section to handle openshift pod setup and configuration.
+14. **peer** - Probes and detaches hosts to form and destroy Trusted Storage Pools respectively.
+15. **volume** - Creates and configures Gluster volumes
+16. **clients** - Mounts and un-mounts the Gluster volume. Supported filesystems types are: fuse, nfs, and cifs.
+
 
 Pretty neat, huh? It is about to get neater!
 There are some additional things that will help you write your configuration file.
