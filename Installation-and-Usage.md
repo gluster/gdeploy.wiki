@@ -31,7 +31,7 @@
 ##Usage
 
 To use the framework create a configuration file as per your needs.
-Follow the instructions [here](../Cooking-the-perfect-configuration-file)
+Follow the instructions [here](Cooking-the-perfect-configuration-file)
 to create your configuration file.
 
 See gdeploy.conf(5) manpage for more details.
