@@ -3,7 +3,7 @@
 * [Synopsis](#Synopsis)
 * [Requirements](#Requirements)
 * [Options](#Options)
-* [Examples](#Peer-Examples)
+* [Examples](#Examples)
 
 ### Synopsis
 * Attach or detach GlusterFS peers
@@ -20,7 +20,7 @@
 | nodes | yes | |   | Nodes that have to be probed to form a cluster. Do not include the node from which peers are probed |
 | state | yes | |  [**present**/**absent**]  | Whether the given hosts are to be probed or detached. This is a list variable. |
 
-### Peer Examples
+### Examples
 
 * Probe the peers from 10.70.42.25
 
