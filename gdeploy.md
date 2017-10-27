@@ -14,9 +14,9 @@ glusterfs_pv
 glusterfs_vg  
 glusterfs_lv  
 
-## gdeploy roles for the deployment of GlusterFS volumes and other features
+## gdeploy roles
 
-Using the above modules and the modules provided by Ansible upstream we build roles for deployment of GlusterFS and for implementing other usecases.
+Using the above modules and the modules provided by Ansible project we build roles for deployment of GlusterFS and  implementing other usecases.
 
 ### System
   - backend_setup --- A generic backend setup for GlusterFS volume   
@@ -82,4 +82,12 @@ Using the above modules and the modules provided by Ansible upstream we build ro
 ### rhhi
   - rhhi_setup   
   - rhhi_destroy   
-  - rhhi_ovirt   
+  - rhhi_ovirt
+
+# gdepoy tool
+
+The roles can be invoked by `ansible-playbook’ by manually providing the variables and writing a playbook to call the necessary roles. Or one can choose to use the Ansible Tower to invoke the roles.
+
+Alternatively the project provides the `gdeploy’ CLI to invoke the roles to achieve the usecases. Input for the role variables can be provided by the configuration files. We will support configuration files in .ini and .yaml format.
+
+
