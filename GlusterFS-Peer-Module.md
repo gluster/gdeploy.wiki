@@ -15,7 +15,7 @@
 | --- | --- | --- | --- | --- | 
 | force | no | no |  [**yes** / **no**]  | Valid only for detaching a peer, by default force=no |
 | nodes | yes | |   | Nodes that have to be probed to form a cluster. Do not include the node from which peers are probed |
-| state | yes | |  [**present** / **absent**]  | Whether the given hosts are to be probed or detached. This is a list variable. |
+| state | yes | |  [**present**/**absent**]  | Whether the given hosts are to be probed or detached. This is a list variable. |
 
 ### Examples
 
