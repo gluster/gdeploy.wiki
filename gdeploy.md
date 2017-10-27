@@ -19,17 +19,17 @@ glusterfs_pv
 glusterfs_vg  
 glusterfs_lv  
 
-## gdeploy roles
+## Ansible roles for gdeploy
 
 Using the above modules and the modules provided by Ansible project we build roles for deployment of GlusterFS and  implementing other usecases.
 
 ### System
-  - backend_setup --- A generic backend setup for GlusterFS volume   
+  - backend_setup  --- A generic backend setup for GlusterFS volume   
   - backend_reset  --- A generic backend reset for GlusterFS volume   
-  - glusterfs_vg       --- Create a volume group   
-  - glusterfs_lv        --- Create a logical volume   
-  - mount                 --- mount a logical volume, or a GlusterFS volume   
-  - umount               --- umount a logical volume, or a GlusterFS volume   
+  - glusterfs_vg   --- Create a volume group   
+  - glusterfs_lv   --- Create a logical volume   
+  - mount          --- mount a logical volume, or a GlusterFS volume   
+  - umount         --- umount a logical volume, or a GlusterFS volume   
 
 ### glusterfs_volume
   - volume_create        --- Create a GlusterFS volume   
