@@ -13,3 +13,23 @@
 ### Requirements  
 * GlusterFS packages
 * Python 2.7 and above
+
+### Options  
+
+| parameters | required | default | choices | comments |
+| --- | --- | --- | --- | --- | 
+| arbiter_count | no | no |  | Number of arbiter bricks to use |
+| bricks | no | |   |  |
+| disperse | no | |  |  |
+| disperse_count | no | |  |  |
+| force | no | |  |  |
+| nodes | no | |  |  |
+| redundancy_count | no | |  |  |
+| replica_count |  | |  |  |
+| state |  | |  |  |
+| transport |  | |  |  |
+| name |  | |  |  |
+
+
+
+### Examples    
