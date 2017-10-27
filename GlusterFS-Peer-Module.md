@@ -3,7 +3,7 @@
 * [Synopsis](#Synopsis)
 * [Requirements](#Requirements)
 * [Options](#Options)
-* [Examples](#Examples)
+* [Examples](./#Examples)
 
 ### Synopsis
 * Attach or detach GlusterFS peers
