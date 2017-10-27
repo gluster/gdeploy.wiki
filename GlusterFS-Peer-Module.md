@@ -5,14 +5,14 @@
 * [Options](#Options)
 * [Examples](#Examples)
 
-### Synopsis
+### Synopsis  
 * Attach or detach GlusterFS peers
 
-### Requirements
+### Requirements  
 * GlusterFS packages
 * Python 2.7 and above
 
-### Options
+### Options  
 
 | parameters | required | default | choices | comments |
 | --- | --- | --- | --- | --- | 
@@ -20,7 +20,7 @@
 | nodes | yes | |   | Nodes that have to be probed to form a cluster. Do not include the node from which peers are probed |
 | state | yes | |  [**present**/**absent**]  | Whether the given hosts are to be probed or detached. This is a list variable. |
 
-### Examples
+### Examples    
 
 * Probe the peers from 10.70.42.25
 
