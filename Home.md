@@ -7,16 +7,16 @@ roles to deploy NFS Ganesha, Samba, Geo-Replication, and other GlusterFS feature
 
 ## GlusterFS Modules
 
-[glusterfs_peer]
+glusterfs_peer
 
-[glusterfs_volume]
+glusterfs_volume
 
-[glusterfs_georep]
+glusterfs_georep
 
 ## Logical volume modules to setup backend for GlusterFS
 
-[glusterfs_pv]
+glusterfs_pv
 
-[glusterfs_vg]
+glusterfs_vg
 
-[glusterfs_lv]
+glusterfs_lv
