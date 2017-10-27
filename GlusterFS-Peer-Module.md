@@ -1,6 +1,9 @@
 ### glusterfs_peer  -  Manage GlusterFS peers     
 
-
+* [Synopsis](#Synopsis)
+* [Requirements](#Requirements)
+* [Options](#Options)
+* [Examples](#Examples)
 
 ### Synopsis
 * Attach or detach GlusterFS peers
