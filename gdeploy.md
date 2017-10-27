@@ -2,10 +2,10 @@ _gdeploy is a tool to set-up, deploy, and configure software over multiple hosts
 
 This repository provides the modules, roles, and playbooks to deploy GlusterFS. This repository also includes roles to deploy NFS Ganesha, Samba, Geo-Replication, and other GlusterFS features.
 
-[GlusterFS Modules](#GlusterFS-Modules)  
-[Logical volume modules to setup backend for GlusterFS](#Logical-volume-modules-to-setup-backend-for-GlusterFS)  
-[gdeploy roles](#gdeploy-roles)  
-[gdepoy tool](#gdepoy-tool)  
+* [GlusterFS Modules](#GlusterFS-Modules)  
+* [Logical volume modules to setup backend for GlusterFS](#Logical-volume-modules-to-setup-backend-for-GlusterFS)  
+* [gdeploy roles](#gdeploy-roles)  
+* [gdepoy tool](#gdepoy-tool)  
 
 ## GlusterFS Modules
 
