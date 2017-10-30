@@ -11,7 +11,7 @@ This repository provides the modules, roles, and playbooks to deploy GlusterFS. 
 
 [glusterfs_peer](https://github.com/gluster/gdeploy/wiki/GlusterFS-Peer-Module)  
 [glusterfs_volume](https://github.com/gluster/gdeploy/wiki/GlusterFS-Volume-Module)  
-glusterfs_georep
+[glusterfs_georep](https://github.com/gluster/gdeploy/wiki/GlusterFS-Georep-Module)  
 
 ## Logical volume modules to setup backend for GlusterFS
 
