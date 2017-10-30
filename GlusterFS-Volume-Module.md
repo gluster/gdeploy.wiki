@@ -128,3 +128,32 @@
              transport: tcp,rdma
 ```
 
+6. Start a volume
+
+```
+---
+- hosts: master
+  remote_user: root
+  gather_facts: no
+
+  tasks:
+  - name: Start a volume
+    volume:
+             state: started
+             name: repvol
+```
+
+7. Stop a volume
+
+```
+---
+- hosts: master
+  remote_user: root
+  gather_facts: no
+
+  tasks:
+  - name: Start a volume
+    volume:
+             state: stopped
+             name: repvol
+```
