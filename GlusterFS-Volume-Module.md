@@ -31,4 +31,100 @@
 
 
 
-### Examples    
+### Examples  
+
+1. Create a replicate volume with two bricks
+
+```
+---
+- hosts: master
+  remote_user: root
+  gather_facts: no
+
+  tasks:
+  - name: Creates a volume
+    glusterfs_volume:
+             state: present
+             name: repvol
+             bricks:
+                - 10.70.42.25:/brick/rep
+                - 10.70.43.142:/brick/rep
+             transport: tcp
+             replica_count: 2
+
+```
+
+2. Delete a volume named repvol
+
+```
+---
+- hosts: master
+  remote_user: root
+  gather_facts: no
+
+  tasks:
+  - name: Delete a volume
+    volume:
+             state: absent
+             name: repvol
+```
+
+3. Create a distributed volume  
+
+```
+- hosts: master
+  remote_user: root
+  gather_facts: no
+
+  tasks:
+  - name: Creates a volume
+    volume:
+             state: present
+             name: distvol
+             bricks:
+                - 10.70.42.25:/brick/rep
+                - 10.70.43.142:/brick/rep
+             transport: tcp
+```
+
+4. Create a disperse volume with redundancy count 1
+
+```
+---
+- hosts: master
+  remote_user: root
+  gather_facts: no
+
+  tasks:
+  - name: Creates a volume
+    volume:
+             state: present
+             name: disp
+             disperse: yes
+             bricks:
+                - 10.70.42.25:/brick/rep
+                - 10.70.43.142:/brick/rep
+                - 10.70.43.142:/redbrick/redun
+             disperse_count: 2
+             redundancy_count: 1
+```
+
+5. Create a volume with transport type tcp,rdma
+
+```
+---
+- hosts: master
+  remote_user: root
+  gather_facts: no
+
+  tasks:
+  - name: Creates a volume
+    volume:
+             state: present
+             volume: glvol
+             bricks:
+                - 10.70.42.25:/brick/rep
+                - 10.70.43.142:/brick/rep
+             transport: tcp,rdma
+```
+
