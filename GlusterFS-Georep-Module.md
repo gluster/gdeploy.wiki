@@ -36,7 +36,8 @@
 |rsync_options|||||
 |slavevol|||||
 |ssh_command|||||
-|state|||||
+|state|yes||**present** / **absent** / ||
+|start|||||
 |sync_acls|||||
 |sync_jobs|||||
 |sync_xattrs|||||
