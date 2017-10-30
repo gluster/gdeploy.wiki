@@ -18,7 +18,7 @@
 
 | parameters | required | default | choices | comments |
 | --- | --- | --- | --- | --- | 
-| arbiter_count | no | no |  | Number of arbiter bricks to use |
+| arbiter_count | no | |  | Number of arbiter bricks to use |
 | bricks | yes | |   | Bricks that form the GlusterFS volume. The format of the bricks would be hostname:mountpoint/brick_dir alternatively user can provide just mountpoint/birck_dir, in such a case nodes variable has to be set |
 | disperse_count | | |  | Disperse count for the volume. If this value is specified, a dispersed volume will be  created |
 | force | no | | **yes** / **no** | Force option will be used while creating a volume, any warnings will be suppressed. |
