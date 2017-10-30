@@ -152,7 +152,7 @@
   gather_facts: no
 
   tasks:
-  - name: Start a volume
+  - name: Stop a volume
     volume:
              state: stopped
              name: repvol
