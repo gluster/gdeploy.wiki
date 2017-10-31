@@ -25,10 +25,10 @@
 |force|no|no|**yes** / **no**|Create/Start geo-replication with force option.|
 |georepuser|no|||A secure session is created if the georepuser is set. If georepuser is not set, a root session is created.|
 |gluster_log_file|no|||File to be used for logging.|
-|gluster_log_level|no||**EMERG** **ALERT** **CRIT** **ERR** **WARNING** **NOTICE** **INFO** **DEBUG**|Set the gluster log level.|
+|gluster_log_level|no||**EMERG** / **ALERT** / **CRIT** / **ERR** / **WARNING** / **NOTICE** / **INFO** /  **DEBUG**|Set the gluster log level.|
 |ignore_deletes|no|||A geo-replication configuration option. If this option is set to 1, a file deleted on the master will not trigger a delete operation on the slave. As a result, the slave will remain as a superset of the master and can be used to recover the master in the event of a crash and/or accidental delete.|
 |log_file|no|||Log file to be used for geo-replication logging.|
-|log_level|no||*EMERG** **ALERT** **CRIT** **ERR** **WARNING** **NOTICE** **INFO** **DEBUG**|Log level to be set for geo-replication session.|
+|log_level|no||**EMERG** / **ALERT** / **CRIT** / **ERR** / **WARNING** / **NOTICE** / **INFO** / **DEBUG**|Log level to be set for geo-replication session.|
 |log_rsync_performance|no||**yes** / **no**|If this option is set to enable, geo-replication starts recording the rsync performance in log files. By default, this option is disabled.|
 |mastervol|yes|||Master volume name|
 |meta_volume_mnt|no|||The path of the meta volume mount point.|
