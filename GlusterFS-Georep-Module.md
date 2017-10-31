@@ -40,7 +40,7 @@
 |start_on_creation|no|**no**|**yes**/**no**|If set yes, geo-replication sessions are started upon creation. Default behavior is not to start the sessions.|
 |sync_acls|no||**yes** / **no**|Syncs acls to the Slave cluster. By default, this option is enabled.|
 |sync_jobs|no|||The number of simultaneous files/directories that can be synchronized.|
-|sync_xattrs|no|||Syncs extended attributes to the Slave cluster. By default, this option is enabled.|
+|sync_xattrs|no||**true** / **false**|Syncs extended attributes to the Slave cluster. By default, this option is enabled.|
 |timeout|no|||The timeout period in seconds.|
 |use_meta_volume|no||**true** / **false**|Set this option to enable, to use meta volume in Geo-replicaiton. By default, this option is disabled.|
 |use_tarssh|no||**true** / **false**|The use-tarssh command allows tar over Secure Shell protocol. Use this option to handle workloads of files that have not undergone edits.|
