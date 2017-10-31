@@ -20,7 +20,7 @@
 
 | parameters | required | default | choices | comments |
 | --- | --- | --- | --- | --- | 
-|changelog_log_level|no|| **EMERG** **ALERT** **CRIT** **ERR** **WARNING** **NOTICE** **INFO** **DEBUG** |Log levels for geo-replication changelog.|
+|changelog_log_level|no|| **EMERG** / **ALERT** / **CRIT** / **ERR** / **WARNING** / **NOTICE** / **INFO** / **DEBUG** |Log levels for geo-replication changelog.|
 |checkpoint|no|now|**now** / timestamp|Used with config option, to set the checkpoint time.|
 |force|no|no|**yes** / **no**|Create/Start geo-replication with force option.|
 |georepuser|no|||A secure session is created if the georepuser is set. If georepuser is not set, a root session is created.|
