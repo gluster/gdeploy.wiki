@@ -49,3 +49,50 @@
 
 ### Examples  
 
+1. Create a geo-replication session
+
+```
+---
+- hosts: georep_master
+  remote_user: root
+  gather_facts: no
+
+  tasks:
+  - name: Create the geo-rep session
+    georep: state: present
+            mastervol: mastervol
+            slavevol: slavevol
+            force: true
+            secure: no
+```
+
+2. Delete a georeplication session
+
+```
+---
+- hosts: georep_master
+  remote_user: root
+  gather_facts: no
+
+  tasks:
+  - name: Delete the geo-rep session
+    georep: state: absent
+            mastervol: mastervol
+            slavevol: slavevol
+```
+
+3. Stop a georeplication session
+
+```
+---
+- hosts: georep_master
+  remote_user: root
+  gather_facts: no
+
+  tasks:
+  - name: Stop the geo-rep session
+    georep: state: stopped
+            mastervol: mastervol
+            slavevol: slavevol
+            force: yes
+```
