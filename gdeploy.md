@@ -15,9 +15,9 @@ This repository provides the modules, roles, and playbooks to deploy GlusterFS. 
 
 ## Logical volume modules to setup backend for GlusterFS
 
-glusterfs_pv  
-glusterfs_vg  
-glusterfs_lv  
+[glusterfs_pv](https://github.com/gluster/gdeploy/wiki/GlusterFS-PV-Module)  
+[glusterfs_vg](https://github.com/gluster/gdeploy/wiki/GlusterFS-VG-Module)  
+[glusterfs_lv](https://github.com/gluster/gdeploy/wiki/GlusterFS-LV-Module)  
 
 ## Ansible roles for gdeploy
 
