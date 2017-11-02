@@ -62,7 +62,7 @@
 
 ```
 ---
-- hosts: 10.70.42.25
+- hosts: master 
   remote_user: root
   gather_facts: no
 
