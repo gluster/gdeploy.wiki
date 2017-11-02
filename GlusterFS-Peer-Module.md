@@ -58,7 +58,7 @@
           - 10.70.43.3
 ```
 
-* Detach the peers from 10.70.42.25 by force
+* Detach the peers from master with option force
 
 ```
 ---
