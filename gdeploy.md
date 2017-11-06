@@ -31,7 +31,9 @@ Using the above modules and the modules provided by Ansible project we build rol
   - mount          --- mount a logical volume, or a GlusterFS volume   
   - umount         --- umount a logical volume, or a GlusterFS volume   
 
-### glusterfs_volume
+### glusterfs
+  - peer_probe           --- Peer probe a node; add a node to cluster    
+  - peer_detach          --- Detach a node from the cluster   
   - volume_create        --- Create a GlusterFS volume   
   - volume_delete        --- Delete a GlusterFS volume   
 
