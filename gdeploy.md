@@ -86,10 +86,6 @@ Using the above modules and the modules provided by Ansible project we build rol
   - glusterfs_snapshot_restore  
   - glusterfs_snapshot_config  
 
-### rhhi
-  - rhhi_setup   
-  - rhhi_destroy   
-  - rhhi_ovirt
 
 # gdepoy tool
 
