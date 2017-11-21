@@ -5,7 +5,7 @@ This repository provides the modules, roles, and playbooks to deploy GlusterFS. 
 * [GlusterFS Modules](#GlusterFS-Modules)  
 * [Logical volume modules to setup backend for GlusterFS](#Logical-volume-modules-to-setup-backend-for-GlusterFS)  
 * [gdeploy roles](#gdeploy-roles)  
-* [gdepoy tool](#gdepoy-tool)  
+* [gdeploy tool](#gdeploy-tool)  
 
 ## GlusterFS Modules
 
@@ -87,7 +87,7 @@ Using the above modules and the modules provided by Ansible project we build rol
   - glusterfs_snapshot_config  
 
 
-# gdepoy tool
+# gdeploy tool
 
 The roles can be invoked by `ansible-playbook’ by manually providing the variables and writing a playbook to call the necessary roles. Or one can choose to use the Ansible Tower to invoke the roles.
 
