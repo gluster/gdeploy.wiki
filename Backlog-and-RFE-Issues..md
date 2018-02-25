@@ -5,7 +5,7 @@
 
 # RFEs
 
-  - Bug #
+  - Bug #296: Provide flexibility to perform volume options on more than one volume for possible features.
   - Bug #
 
 # New Design: Deployment using Ansible Roles
