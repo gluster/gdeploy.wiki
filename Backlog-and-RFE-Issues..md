@@ -7,6 +7,9 @@
 
   - Bug #398: Rename the volume module and enhance it.(**)
   - Bug #296: Provide flexibility to perform volume options on more than one volume for possible features.
+  - Bug #394: Enhance the lv module and add more documentation.
+  - Bug #395: Modify the vg module to conform to ansible standards.
+  - Bug #396: Modify existing pv module to conform to ansible standards.
   - Bug #
 
 # New Design: Deployment using Ansible Roles
