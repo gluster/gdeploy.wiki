@@ -1,10 +1,11 @@
 # New Features!
 
   - Bug #332: Support for all possible volume types.
-  - Bug #331: Expanding cluster should be more seamless.
+  - Bug #331: Expanding cluster should be more seamless.(*)
 
 # RFEs
 
+  - Bug #398: Rename the volume module and enhance it.(**)
   - Bug #296: Provide flexibility to perform volume options on more than one volume for possible features.
   - Bug #
 
@@ -32,3 +33,6 @@
 
   - Bug #
   - Bug #
+
+* Expansion of cluster with added knowledge of master nodes.
+** Issue containing the roles design for gluster_volume and other features to be merged in the same.
