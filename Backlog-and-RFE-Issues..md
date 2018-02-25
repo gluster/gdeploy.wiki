@@ -1,7 +1,7 @@
 # New Features!
 
   - Bug #332: Support for all possible volume types.
-  - Bug #
+  - Bug #331: Expanding cluster should be more seamless.
 
 # RFEs
 
