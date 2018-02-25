@@ -10,6 +10,16 @@
 
 # New Design: Deployment using Ansible Roles
 
+  - Bug #401: Merge the snapshot module into gluster_volume.
+  - Bug #400: Merge the quota module into gluster_volume.
+  - Bug #399: Merge the georep module into gluster_volume.
+  - Bug #397: Merge the volume-set module with gluster_volume.
+  - Bug #
+  - Bug #
+  - Bug #
+  - Bug #
+  - Bug #
+  - Bug #
   - Bug #
   - Bug #
 
