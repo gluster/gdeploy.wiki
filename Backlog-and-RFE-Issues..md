@@ -1,6 +1,6 @@
 # New Features!
 
-  - Bug #
+  - Bug #332: Support for all possible volume types.
   - Bug #
 
 # RFEs
