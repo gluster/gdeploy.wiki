@@ -2,7 +2,8 @@
 
   - Bug #332: Support for all possible volume types.
   - Bug #331: Expanding cluster should be more seamless.(*)
-  - Bug #384: Providing disks as in example in pv.py does not work
+  - Bug #384: Providing disks as in example in pv.py does not work.
+  - Bug #120: adding channels should be done in one shot, if there are multiple channels.
 
 # RFEs
 
